@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="f5191b03-5318-45e0-a173-05071addac5b" name="https://github.com/Gerald20001/SpringMVCStarterApp.git" url="https://github.com/Gerald20001/SpringMVCStarterApp.git">
+        <fileTransfer accessType="LOCAL" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
